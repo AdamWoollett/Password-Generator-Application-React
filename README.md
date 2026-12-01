@@ -18,6 +18,10 @@ A preview of what this project looks like when deployed can be viewed on Vercel 
 ## Project Structure
 ```
 Password-Generator-Application-React/
+└─Project-Photos/                             # Screenshots of the project deployment on Vercel for easy reference. Images are of the application in different states.
+├    ├─ Intermediate Image.png
+├    ├─ Starting Image.png
+├    └─ Strong Image.png
 └─public/
 ├    ├─ favicon.svg
 ├    └─ icons.svg
